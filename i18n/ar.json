@@ -1,0 +1,13 @@
+{
+  "--install` from a sites folder (dev, test, sandboxes, demos),": "--install` من مجلد مواقع (dev وtest وsandboxes وdemos)،",
+  ".ddev.site. It is static: there is no database and there are no accounts.": ".ddev.site. وهو ثابت: لا قاعدة بيانات ولا حسابات.",
+  "\"` runs the Astro CLI in it,": "\"` يشغّل Astro CLI فيه،",
+  "` says what the site is; `--run \"": "` يبيّن ماهية الموقع؛ و`--run \"",
+  "` sets up webship-js with the Astro step pack; `--run` runs the suite against the build.": "` يُعدّ webship-js مع حزمة خطوات Astro؛ و`--run` يشغّل مجموعة الاختبارات على البناء.",
+  "`bash cmd-astro-project.sh": "`bash cmd-astro-project.sh",
+  "`bash cmd-tools-astro-cli.sh": "`bash cmd-tools-astro-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "and served at https://": "ويُقدَّم على https://",
+  "in a container like every other project: the site is the Node.js project in": "في حاوية مثل أي مشروع آخر: الموقع هو مشروع Node.js في",
+  "Astro": "Astro"
+}
