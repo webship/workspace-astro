@@ -1,5 +1,9 @@
 # @webship.co/workspace-astro
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-astro) · [GitHub](https://github.com/webship/workspace-astro) · [Issues](https://github.com/webship/workspace-astro/issues) · [Releases](https://github.com/webship/workspace-astro/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/astro) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Astro for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that
 makes a real Astro site from a template in a container, builds it to a production build and serves
 it, an Astro CLI tool for the sites it built, the
@@ -15,15 +19,17 @@ does not apply to a static site is listed under
 The plugin is made from the reference platform plugin,
 [`@webship.co/workspace-wordpress`](https://github.com/webship/workspace-wordpress).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-astro   # npm install into the dashboard
+bash core/scripts/plugins.sh --require @webship.co/workspace-astro   # npm install into the dashboard
 bash core/scripts/plugins.sh --activate astro                            # plugins.astro in settings.yml
 bash core/scripts/plugins.sh --install astro                             # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure astro                           # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require astro --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -108,6 +114,10 @@ What that means for the row menus of an Astro project:
 | Back up this project | Archives the folder; the database export it also tries has nothing to export and says so |
 | Export the database, import a database, snapshots | Do not apply: there is no database |
 | Users (add or cancel the test users) | Does not apply: there are no accounts |
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## The commands
 
